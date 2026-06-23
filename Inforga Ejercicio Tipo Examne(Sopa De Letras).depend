@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1779873555 source:c:\users\sferm\onedrive\informática i\prácticas\inforga ejercicio tipo examne(sopa de letras)\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
